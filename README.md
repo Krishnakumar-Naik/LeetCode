@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -475,6 +478,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1051-height-checker) |
 ## Merge Sort
 |  |
@@ -488,4 +492,8 @@ A collection of LeetCode questions to ace the coding! - Created using
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0912-sort-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
