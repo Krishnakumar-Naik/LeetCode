@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0136-single-number) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0283-move-zeroes) |
