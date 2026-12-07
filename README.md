@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Memoization
@@ -525,4 +526,8 @@ A collection of LeetCode questions to ace the coding! - Created using
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
