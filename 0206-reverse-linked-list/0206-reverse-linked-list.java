@@ -17,10 +17,10 @@ class Solution {
             cur=cur.next;
         }
         Collections.reverse(al);
-        ListNode cur1=head;
+        cur=head;
         for(int i=0;i<al.size();i++){
-            cur1.val=al.get(i);
-            cur1=cur1.next;
+            cur.val=al.get(i);
+            cur=cur.next;
         }
         
         return head;
