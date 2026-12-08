@@ -16,9 +16,9 @@ class Solution {
             al.add(cur.val);
             cur=cur.next;
         }
-        Collections.reverse(al);
+        // Collections.reverse(al);
         cur=head;
-        for(int i=0;i<al.size();i++){
+        for(int i=al.size()-1;i>=0;i--){
             cur.val=al.get(i);
             cur=cur.next;
         }
