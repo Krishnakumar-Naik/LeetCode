@@ -6,9 +6,8 @@ class Solution {
                 st.pop();
             }
             else if(op.equals("D")){
-                int a=st.pop();
+                int a=st.peek()*2;
                 st.push(a);
-                st.push(a*2);
             }
             else if(op.equals("+")){
                 int t1=st.pop();
