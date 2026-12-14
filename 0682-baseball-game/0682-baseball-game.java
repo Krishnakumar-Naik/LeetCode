@@ -1,6 +1,6 @@
 class Solution {
     public int calPoints(String[] operations) {
-        Stack<Integer> st=new Stack<>();
+        Deque<Integer> st=new ArrayDeque<>();
         for(String op:operations){
             if(op.equals("C")){
                 st.pop();
@@ -11,9 +11,7 @@ class Solution {
             }
             else if(op.equals("+")){
                 int t1=st.pop();
-                int t2=st.pop();
-                int sum=t2+t1;
-                st.push(t2);
+                int sum=st.peek()+t1;
                 st.push(t1);
                 st.push(sum);
             }else{
