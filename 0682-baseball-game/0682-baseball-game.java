@@ -3,7 +3,7 @@ class Solution {
         ArrayList<Integer> st=new ArrayList<>();
         for(String op:operations){
             if(op.equals("C")){
-                st.remove(st.get(st.size()-1));
+                st.remove(st.size()-1);
             }else if(op.equals("D")){
                 st.add((st.get(st.size()-1))*2);
             }else if(op.equals("+")){
