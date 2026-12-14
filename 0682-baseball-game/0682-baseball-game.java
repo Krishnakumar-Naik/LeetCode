@@ -1,21 +1,15 @@
 class Solution {
     public int calPoints(String[] operations) {
-        Deque<Integer> st=new ArrayDeque<>();
+        ArrayList<Integer> st=new ArrayList<>();
         for(String op:operations){
             if(op.equals("C")){
-                st.pop();
-            }
-            else if(op.equals("D")){
-                int a=st.peek()*2;
-                st.push(a);
-            }
-            else if(op.equals("+")){
-                int t1=st.pop();
-                int sum=st.peek()+t1;
-                st.push(t1);
-                st.push(sum);
+                st.remove(st.get(st.size()-1));
+            }else if(op.equals("D")){
+                st.add((st.get(st.size()-1))*2);
+            }else if(op.equals("+")){
+                st.add((st.get(st.size()-1))+(st.get(st.size()-2)));
             }else{
-                st.push(Integer.parseInt(op));
+                st.add(Integer.parseInt(op));
             }
         }
         int s=0;
