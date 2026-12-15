@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1544-make-the-string-great](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1544-make-the-string-great) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1189-maximum-number-of-balloons](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1446-consecutive-characters](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1446-consecutive-characters) |
+| [1544-make-the-string-great](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1927-sum-game](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1927-sum-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
