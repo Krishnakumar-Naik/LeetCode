@@ -13,11 +13,11 @@ class Solution {
                 }
             }
         }
-        String ans="";
+        StringBuilder ans=new StringBuilder();
         for(char c:st){
-            ans+=c+"";
+            ans.append(st.pop());
         }
-        StringBuilder sb=new StringBuilder(ans);
-        return sb.reverse().toString();
+        // StringBuilder sb=new StringBuilder(ans);
+        return ans.reverse().toString();
     }
 }
