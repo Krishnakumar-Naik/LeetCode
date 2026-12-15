@@ -1,17 +1,21 @@
 class Solution {
     public String removeOuterParentheses(String s) {
         StringBuilder sb=new StringBuilder();
-        int c=0;
-        for(int i=0;i<s.length();i++){
-            if(s.charAt(i)=='('){
-                if(c>0){
-                    sb.append(s.charAt(i));
+        Deque<Character> st=new ArrayDeque<>();
+        for(char c:s.toCharArray()){
+            if(st.isEmpty()){
+                if(c=='('){
+                    st.push(c);
                 }
-                c++;
             }else{
-                c--;
-                if(c>0){
-                    sb.append(s.charAt(i));
+                if(c=='('){
+                    st.push(c);
+                    sb.append(c);
+                }else{
+                    st.pop();
+                    if(!st.isEmpty()){
+                        sb.append(c);
+                    }
                 }
             }
         }
