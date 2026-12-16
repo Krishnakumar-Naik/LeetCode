@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0232-implement-queue-using-stacks) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [0005-longest-palindromic-substring](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0038-count-and-say) |
 | [0125-valid-palindrome](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0344-reverse-string) |
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
