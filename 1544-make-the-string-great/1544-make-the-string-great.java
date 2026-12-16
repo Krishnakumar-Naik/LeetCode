@@ -6,13 +6,8 @@ class Solution {
                 st.push(c);
             }else{
                 char top=st.peek();
-                if((Character.isUpperCase(top) && Character.isLowerCase(c)) || (Character.isLowerCase(top) && Character.isUpperCase(c))){
-                    if(Character.toLowerCase(top)==Character.toLowerCase(c)){
-                        st.pop();
-                    }else{
-                        st.push(c);
-                    }
-                    
+                if(Math.abs((int)top-(int)c)==32){
+                    st.pop();
                 }else{
                     st.push(c);
                 }
