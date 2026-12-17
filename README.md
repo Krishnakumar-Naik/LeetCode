@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1544-make-the-string-great](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1544-make-the-string-great) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3174-clear-digits](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [2390-removing-stars-from-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2582-pass-the-pillow](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2582-pass-the-pillow) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3174-clear-digits](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3174-clear-digits) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3360-stone-removal-game](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [2409-count-days-spent-together](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2418-sort-the-people) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3174-clear-digits](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3803-count-residue-prefixes](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3803-count-residue-prefixes) |
