@@ -1,14 +1,19 @@
 class Solution {
     public int[] finalPrices(int[] prices) {
         int[] ans=new int[prices.length];
-        for(int i=0;i<prices.length;i++){
-            ans[i]=prices[i];
-            for(int j=i+1;j<prices.length;j++){
-                if(ans[i]>=prices[j]){
-                    ans[i]=prices[i]-prices[j];
-                    break;
-                }
+        Deque<Integer> st=new ArrayDeque<>();
+
+        for(int i=prices.length-1;i>=0;i--){
+            while(!st.isEmpty() && st.peek()>prices[i]){
+                st.pop();
             }
+            if(st.isEmpty()){
+                ans[i]=prices[i];
+            }
+            if(!st.isEmpty()){
+                ans[i]=prices[i]-st.peek();
+            }
+            st.push(prices[i]);
         }
         return ans;
     }
