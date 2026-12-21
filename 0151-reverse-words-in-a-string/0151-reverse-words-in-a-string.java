@@ -17,7 +17,9 @@ class Solution {
                 
             }
 
-            sb.append(s.substring(i+1,end+1));
+            for(int j=i+1;j<=end;j++){
+                sb.append(s.charAt(j));
+            }
         }
         return sb.toString();
     }
