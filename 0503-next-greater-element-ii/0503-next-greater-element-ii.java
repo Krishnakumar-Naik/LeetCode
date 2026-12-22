@@ -24,24 +24,25 @@ class Solution {
         // return res;
 
 
-        int[] temp=new int[nums.length*2];
-        for(int i=0;i<nums.length;i++){
-            temp[i]=nums[i];
-            temp[i+nums.length]=nums[i];
-        }
-        int[] res=new int[temp.length];
+        // int[] temp=new int[nums.length*2];
+        // for(int i=0;i<nums.length;i++){
+        //     temp[i]=nums[i];
+        //     temp[i+nums.length]=nums[i];
+        // }
+        int[] res=new int[nums.length];
         Deque<Integer> st=new ArrayDeque<>();
-        for(int i=temp.length-1;i>=0;i--){
-            while(!st.isEmpty() && st.peek()<=temp[i]){
+        for(int i=(nums.length*2)-1;i>=0;i--){
+            int index=i%nums.length;
+            while(!st.isEmpty() && st.peek()<=nums[index]){
                 st.pop();
             }
             if(st.isEmpty()){
-                res[i]=-1;
+                res[index]=-1;
             }
             if(!st.isEmpty()){
-                res[i]=st.peek();
+                res[index]=st.peek();
             }
-            st.push(temp[i]);
+            st.push(nums[index]);
         }
 
         for(int i=0;i<nums.length;i++){
