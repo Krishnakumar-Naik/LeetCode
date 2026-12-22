@@ -1,24 +1,20 @@
 class Solution {
     public int timeRequiredToBuy(int[] tickets, int k) {
-        Queue<Integer> q=new LinkedList<>();
+        Deque<Integer> q=new ArrayDeque<>();
         for(int i=0;i<tickets.length;i++){
-            q.add(i);
+            q.offer(i);
         }
-        int sec=0;
-        while(!q.isEmpty()){
-            sec++;
-            int person=q.poll();
-            if(tickets[person]>0){
-                tickets[person]--;
+        int c=0;
+        while(!q.isEmpty() && tickets[k]!=0){
+            if(tickets[q.peek()]==0){
+                q.poll();
+            }else{
+                int index=q.poll();
+                tickets[index]-=1;
+                q.offer(index);
+                c++;
             }
-            if(person==k && tickets[person]==0){
-                break;
-            }
-            if(person!=k && tickets[person]==0){
-                continue;
-            }
-            q.add(person);
         }
-        return sec;
+        return c;
     }
 }
