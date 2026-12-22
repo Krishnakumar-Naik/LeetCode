@@ -1,15 +1,21 @@
 class Solution {
     public int countStudents(int[] students, int[] sandwiches) {
-        int[] c=new int[2];
-        for(int std:students){
-            c[std]++;
+        Deque<Integer> q=new ArrayDeque<>();
+        for(int s:students){
+            q.offer(s);
         }
-        for(int sand:sandwiches){
-            if(c[sand]==0){
-                break;
+        int c=0;
+        int top=0;
+        while(!q.isEmpty() && c!=q.size()){
+            int first=q.poll();
+            if(first==sandwiches[top]){
+                top++;
+                c=0;
+            }else{
+                q.offer(first);
+                c++;
             }
-            c[sand]--;
         }
-        return c[0]+c[1];
+        return q.size();
     }
 }
