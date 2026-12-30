@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1748-sum-of-unique-elements](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2057-smallest-index-with-equal-value) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2418-sort-the-people) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding! - Created using
 | [1544-make-the-string-great](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1927-sum-game](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/Krishnakumar-Naik/LeetCode/tree/master/2390-removing-stars-from-a-string) |
